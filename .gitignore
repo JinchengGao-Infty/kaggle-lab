@@ -1,0 +1,6 @@
+data/
+submissions/
+runs/
+__pycache__/
+.env
+
